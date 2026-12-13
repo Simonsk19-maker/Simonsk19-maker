@@ -39,6 +39,7 @@ Help your team spot scams and keep accounts safe.
 - **[windows-security-check](https://github.com/Simonsk19-maker/windows-security-check)** — read-only check of Windows PCs for common security problems
 - **[microsoft-365-security-setup](https://github.com/Simonsk19-maker/microsoft-365-security-setup)** — lock down your business M365: MFA + the key protections, in plain English
 - **[been-hacked-first-response](https://github.com/Simonsk19-maker/been-hacked-first-response)** — calm, printable "what to do first" one-pager if you're hacked or scammed
+- **[ai-scams-staying-safe](https://github.com/Simonsk19-maker/ai-scams-staying-safe)** — spot AI-powered scams (voice cloning, deepfakes, AI phishing, fake AI apps) and stay safe — for everyone, not just businesses
 
 ## 🖥️ Windows & networks
 Set up and look after PCs and networks.
@@ -48,6 +49,8 @@ Set up and look after PCs and networks.
 - **[network-inventory](https://github.com/Simonsk19-maker/network-inventory)** — one command lists every device on a network (PCs, printers, cameras, NAS…) → CSV + HTML report
 - **[pc-running-slow-fix](https://github.com/Simonsk19-maker/pc-running-slow-fix)** — plain-English checklist to speed up a slow PC + a read-only health-check script
 - **[new-m365-user](https://github.com/Simonsk19-maker/new-m365-user)** — create a Microsoft 365 user with PowerShell, then get the matching `New-ADUser` command
+- **[network-pc-setup](https://github.com/Simonsk19-maker/network-pc-setup)** — set up lots of PCs from one PC over the network (install apps, debloat, settings) + a zero-touch guide
+- **[printer-scanner-troubleshooting](https://github.com/Simonsk19-maker/printer-scanner-troubleshooting)** — plain-English checklist for when a printer or scanner won't play nicely
 
 ## 💾 Backup & recovery
 Make sure you can get your data back.
