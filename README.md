@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Simon 👋
+<img src="https://raw.githubusercontent.com/Simonsk19-maker/Simonsk19-maker/main/header.svg" alt="Hi, I'm Simon — free, plain-English IT tools" width="100%" />
 
-**UK-based IT technician** · building **free, plain-English tools** for small businesses & fellow IT folk
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=Simonsk19-maker&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 <img src="https://img.shields.io/github/followers/Simonsk19-maker?label=Followers&style=flat&logo=github" alt="Followers" />
@@ -54,6 +54,13 @@ Make sure you can get your data back.
 
 - **[backup-check-3-2-1](https://github.com/Simonsk19-maker/backup-check-3-2-1)** — the 3-2-1 rule + a 5-minute check to prove your backups actually work
 - **[microsoft-365-backup](https://github.com/Simonsk19-maker/microsoft-365-backup)** — why Microsoft 365 isn't fully backed up, and how to fix it
+
+## 👥 Running your business IT
+Getting set up and looking after your team.
+
+- **[small-business-it-starter-kit](https://github.com/Simonsk19-maker/small-business-it-starter-kit)** — "just started a business — what IT do I actually need?" without overspending
+- **[new-starter-leaver-it-checklist](https://github.com/Simonsk19-maker/new-starter-leaver-it-checklist)** — set new staff up right, and lock down leavers' access safely
+- **[free-tools-for-small-firms](https://github.com/Simonsk19-maker/free-tools-for-small-firms)** — hand-picked free & low-cost tools, grouped by job
 
 ## 🔄 Migrations & upgrades
 Move things over with as little downtime as possible.
