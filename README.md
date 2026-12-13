@@ -78,6 +78,22 @@ Cheat-sheets for when you just need the command.
 
 ---
 
+## 🎮 I also build custom gaming PCs
+
+Away from the IT tools, I hand-build **custom gaming PCs** under my brand **[Smashit-it](https://smashitit.co.uk)** — built to your budget, tested, and ready to play. 🕹️
+
+| Tier | Great for | Typical build |
+|---|---|---|
+| 🟢 **Starter** | Smooth **1080p** gaming | 6-core CPU · RTX 40/50-series · 16GB DDR5 · 1TB NVMe SSD · Windows 11 |
+| 🔵 **Mid-range** | High-FPS **1440p** | 8-core CPU · upper RTX 40/50-series · 32GB DDR5 · NVMe SSD · Wi-Fi |
+| 🔴 **High-end** | **4K & streaming** | Top-tier CPU · flagship GPU · 32–64GB DDR5 · fast NVMe · quiet cooling |
+
+✨ **Also:** upgrades (SSD, RAM, GPU), fresh Windows setup, and cable-tidy, airflow-friendly builds.
+
+📩 **Want one built for you?** Specs and budget are up to you — **message me** and I'll put together the right build. → **[smashitit.co.uk](https://smashitit.co.uk)**
+
+---
+
 <div align="center">
 
 ### ⭐ Found something useful?
