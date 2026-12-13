@@ -37,6 +37,8 @@ Help your team spot scams and keep accounts safe.
 - **[phishing-awareness-training](https://github.com/Simonsk19-maker/phishing-awareness-training)** — self-hosted "spot the scam" staff training + a safe test-email sender (no password capture)
 - **[secure-password](https://github.com/Simonsk19-maker/secure-password)** — password generator + one-time self-destructing share links (encrypted in your browser)
 - **[windows-security-check](https://github.com/Simonsk19-maker/windows-security-check)** — read-only check of Windows PCs for common security problems
+- **[microsoft-365-security-setup](https://github.com/Simonsk19-maker/microsoft-365-security-setup)** — lock down your business M365: MFA + the key protections, in plain English
+- **[been-hacked-first-response](https://github.com/Simonsk19-maker/been-hacked-first-response)** — calm, printable "what to do first" one-pager if you're hacked or scammed
 
 ## 🖥️ Windows & networks
 Set up and look after PCs and networks.
@@ -44,6 +46,14 @@ Set up and look after PCs and networks.
 - **[windows-pc-setup](https://github.com/Simonsk19-maker/windows-pc-setup)** — get a new Windows 10/11 PC ready: updates, debloat, apps, Microsoft 365, power settings
 - **[network-audit](https://github.com/Simonsk19-maker/network-audit)** — read-only health check of Windows PCs: support status, hardware, updates
 - **[network-inventory](https://github.com/Simonsk19-maker/network-inventory)** — one command lists every device on a network (PCs, printers, cameras, NAS…) → CSV + HTML report
+- **[pc-running-slow-fix](https://github.com/Simonsk19-maker/pc-running-slow-fix)** — plain-English checklist to speed up a slow PC + a read-only health-check script
+- **[new-m365-user](https://github.com/Simonsk19-maker/new-m365-user)** — create a Microsoft 365 user with PowerShell, then get the matching `New-ADUser` command
+
+## 💾 Backup & recovery
+Make sure you can get your data back.
+
+- **[backup-check-3-2-1](https://github.com/Simonsk19-maker/backup-check-3-2-1)** — the 3-2-1 rule + a 5-minute check to prove your backups actually work
+- **[microsoft-365-backup](https://github.com/Simonsk19-maker/microsoft-365-backup)** — why Microsoft 365 isn't fully backed up, and how to fix it
 
 ## 🔄 Migrations & upgrades
 Move things over with as little downtime as possible.
